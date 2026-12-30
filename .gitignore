@@ -21,6 +21,8 @@ pnpm-debug.log*
 infra/data/
 apps/web/data/
 data/
+# ...but not the source module apps/web/src/lib/data
+!apps/web/src/lib/data/
 
 # OS / editor
 .DS_Store
